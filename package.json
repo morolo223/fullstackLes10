@@ -1,0 +1,20 @@
+{
+  "name": "fullstackles10",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/morolo223/fullstackLes10#readme",
+  "bugs": {
+    "url": "https://github.com/morolo223/fullstackLes10/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/morolo223/fullstackLes10.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
